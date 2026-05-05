@@ -6,4 +6,5 @@ venv/
 easyroms.zip
 easyroms.tar.zst
 .vscode
-*.pyc
+*.pyc\
+devtty1
