@@ -1,0 +1,9 @@
+target/
+Cargo.lock
+.env
+venv/
+.git
+easyroms.zip
+easyroms.tar.zst
+.vscode
+*.pyc
