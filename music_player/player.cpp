@@ -44,11 +44,11 @@ struct FileEntry { std::string name, fullPath; bool isDir, isAudio; };
 
 // ── Settings config (persisted to ~/.arkmusic.cfg) ───────────────────────────
 struct Config {
-    std::string musicFolder    = "/home/pi/Music";
-    std::string spotClientId   = "";
-    std::string spotSecret     = "";
+    std::string musicFolder    = "/roms/Music";
+    std::string spotClientId   = "647869e4a3d84886b937abac8d0a3111";
+    std::string spotSecret     = "0d50a09179b2499db978bf24b8473a9d";
     int  volume                = 100;   // 0–128
-    bool shuffle               = false;
+    bool shuffle               = 1;
     bool repeat                = false;
 };
 
